@@ -1,6 +1,7 @@
 
+
 import mammoth from 'mammoth';
-import { Service, Assignment } from '../types';
+import { Service, Assignment } from '../types.ts';
 
 export const parseServicesFromWord = async (fileBuffer: ArrayBuffer): Promise<Service[]> => {
     const { value: text } = await mammoth.extractRawText({ arrayBuffer: fileBuffer });

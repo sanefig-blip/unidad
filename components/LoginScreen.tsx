@@ -1,6 +1,7 @@
 
+
 import React, { useState } from 'react';
-import { LockClosedIcon } from './icons';
+import { LockClosedIcon } from './icons.tsx';
 
 interface LoginScreenProps {
   onLoginSuccess: () => void;

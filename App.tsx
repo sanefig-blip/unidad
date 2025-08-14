@@ -1,25 +1,27 @@
 
 
+
+
 import React, { useState, useEffect, useMemo, useRef } from 'react';
-import { Schedule, Service, Officer, Assignment, Personnel, Rank, ServiceTemplate, rankOrder, Roster } from './types';
-import { scheduleData as preloadedScheduleData } from './data/scheduleData';
-import { rosterData as preloadedRosterData } from './data/rosterData';
-import { commandPersonnelData as defaultCommandPersonnel } from './data/commandPersonnelData';
-import { servicePersonnelData as defaultServicePersonnel } from './data/servicePersonnelData';
-import { defaultUnits } from './data/unitData';
-import { defaultServiceTemplates } from './data/serviceTemplates';
-import { exportScheduleToWord, exportScheduleByTimeToWord, exportScheduleAsExcelTemplate, exportScheduleAsWordTemplate } from './services/exportService';
-import { parseServicesFromWord } from './services/wordImportService';
-import ScheduleDisplay from './components/ScheduleDisplay';
-import TimeGroupedScheduleDisplay from './components/TimeGroupedScheduleDisplay';
-import Nomenclador from './components/Nomenclador';
-import { CalendarIcon, BookOpenIcon, DownloadIcon, ClockIcon, ClipboardListIcon, RefreshIcon, EyeIcon, EyeOffIcon, UploadIcon, QuestionMarkCircleIcon, BookmarkIcon, LogoutIcon, TrashIcon } from './components/icons';
+import { Schedule, Service, Officer, Assignment, Personnel, Rank, ServiceTemplate, rankOrder, Roster } from './types.ts';
+import { scheduleData as preloadedScheduleData } from './data/scheduleData.ts';
+import { rosterData as preloadedRosterData } from './data/rosterData.ts';
+import { commandPersonnelData as defaultCommandPersonnel } from './data/commandPersonnelData.ts';
+import { servicePersonnelData as defaultServicePersonnel } from './data/servicePersonnelData.ts';
+import { defaultUnits } from './data/unitData.ts';
+import { defaultServiceTemplates } from './data/serviceTemplates.ts';
+import { exportScheduleToWord, exportScheduleByTimeToWord, exportScheduleAsExcelTemplate, exportScheduleAsWordTemplate } from './services/exportService.ts';
+import { parseServicesFromWord } from './services/wordImportService.ts';
+import ScheduleDisplay from './components/ScheduleDisplay.tsx';
+import TimeGroupedScheduleDisplay from './components/TimeGroupedScheduleDisplay.tsx';
+import Nomenclador from './components/Nomenclador.tsx';
+import { CalendarIcon, BookOpenIcon, DownloadIcon, ClockIcon, ClipboardListIcon, RefreshIcon, EyeIcon, EyeOffIcon, UploadIcon, QuestionMarkCircleIcon, BookmarkIcon, LogoutIcon, TrashIcon } from './components/icons.tsx';
 import * as XLSX from 'xlsx';
-import HelpModal from './components/HelpModal';
-import RosterImportModal from './components/RosterImportModal';
-import ServiceTemplateModal from './components/ServiceTemplateModal';
-import ExportTemplateModal from './components/ExportTemplateModal';
-import LoginScreen from './components/LoginScreen';
+import HelpModal from './components/HelpModal.tsx';
+import RosterImportModal from './components/RosterImportModal.tsx';
+import ServiceTemplateModal from './components/ServiceTemplateModal.tsx';
+import ExportTemplateModal from './components/ExportTemplateModal.tsx';
+import LoginScreen from './components/LoginScreen.tsx';
 
 type View = 'schedule' | 'time-grouped' | 'nomenclador';
 
@@ -73,7 +75,7 @@ const initializeSchedule = (): Schedule => {
         const newService = { ...service };
         if (!newService.id) newService.id = `service-hydrated-${Date.now()}-${idCounter++}`;
         
-        (newService as any).isHidden = String(service.isHidden) === 'true';
+        newService.isHidden = String((service as any).isHidden) === 'true';
         
         if (Array.isArray(newService.assignments)) {
           newService.assignments = newService.assignments

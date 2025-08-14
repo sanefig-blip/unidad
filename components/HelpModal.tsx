@@ -1,7 +1,7 @@
 import React from 'react';
-import { XIcon, DownloadIcon } from './icons';
-import { exportExcelTemplate, exportWordTemplate } from '../services/exportService';
-import { Personnel } from '../types';
+import { XIcon, DownloadIcon } from './icons.tsx';
+import { exportExcelTemplate, exportWordTemplate } from '../services/exportService.ts';
+import { Personnel } from '../types.ts';
 
 interface HelpModalProps {
   isOpen: boolean;

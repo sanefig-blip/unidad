@@ -1,4 +1,4 @@
-import { Personnel, rankOrder } from '../types';
+import { Personnel, rankOrder } from '../types.ts';
 
 const commandPersonnelList: Personnel[] = [
   { id: '74.239', name: 'MORICONI, Juan Carlos', rank: 'JEFE DE CUERPO DE BOMBEROS' },

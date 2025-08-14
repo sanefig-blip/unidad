@@ -1,4 +1,4 @@
-import { Schedule } from '../types';
+import { Schedule } from '../types.ts';
 
 export const scheduleData: Schedule = {
   "date": "13 DE JULIO DE 2025",
@@ -66,7 +66,7 @@ export const scheduleData: Schedule = {
           "personnel": "ESTACIÓN IV \"RECOLETA\".-",
           "details": [
             "BRO. SUP. L.P. 24944 ACOSTA, CRISTIAN POC: 1128790014",
-            "BRO. SUP. L.P. 26876 ACOSTA, GUILLERMO POC: 1128750275"
+            "BRO. SUP. L.P.26876 ACOSTA, GUILLERMO POC: 1128750275"
           ]
         },
         {

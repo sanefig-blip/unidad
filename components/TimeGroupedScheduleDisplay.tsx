@@ -1,8 +1,9 @@
 
+
 import React, { useState } from 'react';
-import { Assignment } from '../types';
-import AssignmentCard from './AssignmentCard';
-import { ChevronDownIcon, ClockIcon } from './icons';
+import { Assignment } from '../types.ts';
+import AssignmentCard from './AssignmentCard.tsx';
+import { ChevronDownIcon, ClockIcon } from './icons.tsx';
 
 interface TimeGroupedScheduleDisplayProps {
   assignmentsByTime: { [time: string]: Assignment[] };

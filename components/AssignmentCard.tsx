@@ -1,6 +1,6 @@
 import React from 'react';
-import { Assignment } from '../types';
-import { ClockIcon, UsersIcon, LocationMarkerIcon, ClipboardListIcon, AnnotationIcon } from './icons';
+import { Assignment } from '../types.ts';
+import { ClockIcon, UsersIcon, LocationMarkerIcon, ClipboardListIcon, AnnotationIcon } from './icons.tsx';
 
 interface AssignmentCardProps {
     assignment: Assignment;

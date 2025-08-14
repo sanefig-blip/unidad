@@ -1,7 +1,8 @@
 
+
 import React from 'react';
-import { ServiceTemplate } from '../types';
-import { XIcon, TrashIcon, AnnotationIcon } from './icons';
+import { ServiceTemplate } from '../types.ts';
+import { XIcon, TrashIcon, AnnotationIcon } from './icons.tsx';
 
 interface ServiceTemplateModalProps {
   isOpen: boolean;

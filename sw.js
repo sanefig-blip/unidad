@@ -3,7 +3,6 @@ const urlsToCache = [
   './',
   './index.html',
   './index.css',
-  './favicon.svg',
   './index.tsx',
   './App.tsx',
   './types.ts',

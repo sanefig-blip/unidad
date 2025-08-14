@@ -1,7 +1,8 @@
 
+
 import React from 'react';
-import { XIcon, DownloadIcon, UploadIcon } from './icons';
-import { exportRosterTemplate } from '../services/exportService';
+import { XIcon, DownloadIcon, UploadIcon } from './icons.tsx';
+import { exportRosterTemplate } from '../services/exportService.ts';
 
 interface RosterImportModalProps {
   isOpen: boolean;

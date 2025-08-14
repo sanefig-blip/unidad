@@ -1,7 +1,8 @@
 
+
 import { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, HeadingLevel, WidthType, UnderlineType, AlignmentType, ShadingType, PageBreak } from 'docx';
 import * as XLSX from 'xlsx';
-import { Schedule, Assignment, Service } from '../types';
+import { Schedule, Assignment, Service } from '../types.ts';
 
 // Helper to save files
 const saveFile = (data: BlobPart, fileName: string, fileType: string) => {

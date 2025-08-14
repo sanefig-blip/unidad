@@ -1,7 +1,8 @@
 
+
 import React, { useState, useRef, useEffect } from 'react';
-import { TrashIcon, PlusCircleIcon, PencilIcon, XCircleIcon, GripVerticalIcon, ArrowLeftIcon, ArrowRightIcon, KeyIcon } from './icons';
-import { Personnel, Rank, RANKS, Roster } from '../types';
+import { TrashIcon, PlusCircleIcon, PencilIcon, XCircleIcon, GripVerticalIcon, ArrowLeftIcon, ArrowRightIcon, KeyIcon } from './icons.tsx';
+import { Personnel, Rank, RANKS, Roster } from '../types.ts';
 
 interface NomencladorProps {
   commandPersonnel: Personnel[];

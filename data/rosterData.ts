@@ -1,4 +1,4 @@
-import { Roster } from '../types';
+import { Roster } from '../types.ts';
 
 export const rosterData: Roster = {
   '2025-07-01': {

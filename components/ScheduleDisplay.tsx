@@ -1,9 +1,10 @@
 
 
+
 import React, { useState, useEffect, useMemo, useRef } from 'react';
-import { Schedule, Officer, Service, Assignment, Personnel, RANKS, Rank } from '../types';
-import { CalendarIcon, UserGroupIcon, ClipboardListIcon, ChevronDownIcon, PencilIcon, XCircleIcon, AnnotationIcon, PlusCircleIcon, ArrowUpIcon, ArrowDownIcon, TrashIcon, BookmarkIcon, RefreshIcon } from './icons';
-import AssignmentCard from './AssignmentCard';
+import { Schedule, Officer, Service, Assignment, Personnel, RANKS, Rank } from '../types.ts';
+import { CalendarIcon, UserGroupIcon, ClipboardListIcon, ChevronDownIcon, PencilIcon, XCircleIcon, AnnotationIcon, PlusCircleIcon, ArrowUpIcon, ArrowDownIcon, TrashIcon, BookmarkIcon, RefreshIcon } from './icons.tsx';
+import AssignmentCard from './AssignmentCard.tsx';
 
 interface ScheduleDisplayProps {
   schedule: Schedule;
