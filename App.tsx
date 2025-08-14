@@ -2,6 +2,8 @@
 
 
 
+
+
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { Schedule, Service, Officer, Assignment, Personnel, Rank, ServiceTemplate, rankOrder, Roster } from './types.ts';
 import { scheduleData as preloadedScheduleData } from './data/scheduleData.ts';
@@ -75,7 +77,7 @@ const initializeSchedule = (): Schedule => {
         const newService = { ...service };
         if (!newService.id) newService.id = `service-hydrated-${Date.now()}-${idCounter++}`;
         
-        newService.isHidden = String((service as any).isHidden) === 'true';
+        newService.isHidden = (service as any).isHidden === true || String((service as any).isHidden) === 'true';
         
         if (Array.isArray(newService.assignments)) {
           newService.assignments = newService.assignments
